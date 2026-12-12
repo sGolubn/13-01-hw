@@ -45,7 +45,7 @@
 
 ### Решение 1
 
-![изображение](https://github.com/sGolubn/13-01-hw/blob/main/kali.jpg).
+![изображение](https://github.com/sGolubn/13-01-hw/blob/main/kali.jpg)
 
 https://www.exploit-db.com/exploits/17491
 
@@ -71,16 +71,16 @@ https://www.exploit-db.com/exploits/30020
 ### Решение 2
 
 SYN:
-![изображение](https://github.com/sGolubn/13-01-hw/blob/main/Syn.jpg).
+![изображение](https://github.com/sGolubn/13-01-hw/blob/main/Syn.jpg)
 
 FIN:
-![изображение](https://github.com/sGolubn/13-01-hw/blob/main/Fin.jpg).
+![изображение](https://github.com/sGolubn/13-01-hw/blob/main/Fin.jpg)
 
 Xmas:
-![изображение](https://github.com/sGolubn/13-01-hw/blob/main/xmas.jpg).
+![изображение](https://github.com/sGolubn/13-01-hw/blob/main/xmas.jpg)
 
 UDP:
-![изображение](https://github.com/sGolubn/13-01-hw/blob/main/udp.jpg).
+![изображение](https://github.com/sGolubn/13-01-hw/blob/main/udp.jpg)
 
 Отличия в трафике:
 
